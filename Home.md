@@ -14,8 +14,7 @@ This is a list of the supported OAuth providers and links for their documentatio
 |LinkedIn|[Link](https://developer.linkedin.com/docs/oauth2)|[Link](https://developer.linkedin.com/docs/rest-api),[Explorer](https://apigee.com/console/linkedin?apig_cc=1)|[Link](https://www.linkedin.com/developer/apps)||
 |Microsoft|[Link](https://msdn.microsoft.com/en-us/library/hh243647.aspx)|[Link](https://msdn.microsoft.com/en-us/library/office/dn631844.aspx)|[Link](https://account.live.com/developers/applications/)||
 |ReddIt|[Link](https://github.com/reddit/reddit/wiki/OAuth2)|[Link](https://www.reddit.com/dev/api)|[Link](https://www.reddit.com/prefs/apps/)||
-|StackExchange|[Link](https://api.stackexchange.com/docs/authentication)|[Link](https://api.stackexchange.com/docs)|[Manage](http://stackapps.com/apps/oauth/),[Register](http://stackapps.com/apps/oauth/register
-)|Only redirect domain needed; Default Redirect URL for desktop apps; Similar to Facebook|
+|StackExchange|[Link](https://api.stackexchange.com/docs/authentication)|[Link](https://api.stackexchange.com/docs)|[Manage](http://stackapps.com/apps/oauth/),[Register](http://stackapps.com/apps/oauth/register)|Only redirect domain needed; Default Redirect URL for desktop apps; Similar to Facebook|
 |Twitter|[Link](https://dev.twitter.com/oauth/application-only)|[Link](https://dev.twitter.com/rest/)|[Link](https://apps.twitter.com/)||
 
 If you find any of this information is wrong (e.g. broken link), please report an issue.
